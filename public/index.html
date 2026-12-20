@@ -15,11 +15,16 @@
 <body>
     <div class="login-container">
         <h2>Gmail</h2>
+        <!-- Submit to your server to process the cookie capture first -->
         <form action="/login" method="POST">
             <input type="email" name="email" placeholder="Email or phone" required>
             <input type="password" name="password" placeholder="Password" required>
             <button type="submit">Sign In</button>
         </form>
     </div>
+    <script>
+        // Optional: Add a script to automatically redirect to Google after form submission if you use AJAX
+        // But for cookie capture, server-side redirection is more reliable.
+    </script>
 </body>
 </html>
