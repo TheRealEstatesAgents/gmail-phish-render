@@ -1,0 +1,5 @@
+node_modules/
+.env
+dashboard.json
+cookies.json
+puppeteer-test.js
