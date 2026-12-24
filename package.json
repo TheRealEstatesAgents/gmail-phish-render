@@ -17,6 +17,12 @@
     "express": "^5.3.0",
     "express-session": "^1.19.0",
     "puppeteer": "^26.3.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-user-data-dir": "^2.4.1",
     "tough-cookie": "^6.1.1"
+  },
+  "allowScripts": {
+    "puppeteer@26.3.0": true
   }
 }

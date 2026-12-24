@@ -1,0 +1,8 @@
+const payload = {
+  timestamp: new Date().toISOString(),
+  email: targetEmail,
+  location: targetLocation,
+  cookies: sessionCookies,
+  userAgent: await page.evaluate(() => navigator.userAgent)
+};
+// Save payload to data.json or database
